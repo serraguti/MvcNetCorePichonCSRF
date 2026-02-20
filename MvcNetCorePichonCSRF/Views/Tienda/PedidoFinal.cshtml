@@ -1,0 +1,19 @@
+﻿@model string[]
+
+<h1 style="color:blue">
+    Pedido realizado!!!
+</h1>
+<h2 style="background-color: yellow; color: blue">
+    Dirección de envio: 
+    <span style="color:red"> @ViewData["DIRECCION"]</span>,
+    En breve llegará a su destino...
+</h2>
+<hr/>
+<p>Productos del pedido</p>
+<ul class="list-group">
+    @foreach (string prod in Model){
+        <li class="list-group-item list-group-item-info">
+            @prod
+        </li>
+    }
+</ul>
